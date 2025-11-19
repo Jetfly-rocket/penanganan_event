@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!--1 DoubleCklick-->
+    <!-- <p ondblclick="duaKali()">Klik dua kali </p>
+
+<p id="coba"></p>
+
+<script>
+function duaKali() {
+  document.getElementById("coba").innerHTML += "Hello World ";
+}
+</script> -->
+
+
+<!--2 onerrror-->
+<!-- <img src="image.gif" onerror="gambar()">
+
+<p>Fungsi akan terpicu jika ada kesalahan pada pemuatan gambar</p>
+
+<script>
+function gambar() {
+  alert('Gambar gagal dimuat.');
+}
+</script> -->
+
+
+<!-- 3. onkeydown
+<p>Tekan tombol pada keyboarduntuk menginput pada kolom input dibawah</p>
+
+<input type="text" onkeydown="gatau()">
+
+<p id="demo"></p>
+
+<script>
+function gatau() {
+  document.getElementById("demo").innerHTML = "kamu memasukan input ke dalam kolom";
+}
+</script> -->
+
+<!-- 4. onkeyup
+<p>Fungsi akan terpicu saat kamu mengetikkan sesuatu pada kolom, fungsi akan mengubah semua huruf yang kamu ketikkan menjadi kapital</p>
+
+Ketikkan sesuatu: <input type="text" id="fname" onkeyup="kapital()">
+
+<script>
+function kapital() {
+  let x = document.getElementById("fname");
+  x.value = x.value.toUpperCase();
+}
+</script> -->
+
+<!-- 5. onkeypress-->
+<!-- <p>Fungsi akan terpicu saat kamu menekan tombol pada keyboard di dalam kolom</p>
+
+<input type="text" onkeypress="pencet()">
+
+<script>
+function pencet() {
+  alert("Kamu menekan tombol pada keyboard");
+}
+</script> -->
+
+
+<!-- 6. onemousedown -->
+ <!-- <p>Klik  dan tahan Teks dibawah</p>
+<p id="myP" onmousedown="mouseDown()" onmouseup="mouseUp()">
+Fungsi mouseDown() akan membuat tulisan mejadi merah saat diklik./
+Fungsi mouseUp() akan membuat tulisan mejadi biru saat tidak diklik.
+</p>
+
+<script>
+function mouseDown() {
+  document.getElementById("myP").style.color = "red";
+}
+
+function mouseUp() {
+  document.getElementById("myP").style.color = "blue";
+}
+</script> -->
+
+
+<!-- 7. Onemouseover -->
+ <!-- <img onmouseover="bigImg(this)" onmouseout="normalImg(this)" border="0" src="smiley.gif" alt="Smiley" >
+
+<p> function bigImg() Akan Terpicu saat pointer mouse mendekati gambar, gambar akan membesar</p>
+<p>The function normalImg() Akan Terpicu saat pointer mouse menjauhi gambar, gambar akan kembali normal</p>
+
+<script>
+function bigImg(x) {
+  x.style.height = "64px";
+  x.style.width = "64px";
+}
+
+function normalImg(x) {
+  x.style.height = "32px";
+  x.style.width = "32px";
+} 
+</script>-->
+
+
+<!-- 8. onemouseup -->
+      <!-- <p>Klik  dan tahan Teks dibawah</p>
+<p id="myP" onmousedown="mouseDown()" onmouseup="mouseUp()">
+Fungsi mouseDown() akan membuat tulisan mejadi merah saat diklik./
+Fungsi mouseUp() akan membuat tulisan mejadi biru saat tidak diklik.
+</p>
+
+<script>
+function mouseDown() {
+  document.getElementById("myP").style.color = "red";
+}
+
+function mouseUp() {
+  document.getElementById("myP").style.color = "blue";
+}
+</script> -->
+
+<!-- 9.onreset -->
+ <!-- <p>Fungsi akan terpicu saat mereset halaman menggunakan tombol reset</p>
+
+<form onreset="ngereset()">
+  Ketikkan Sesuatu: <input type="text">
+  <input type="reset">
+</form>
+
+<script>
+function ngereset() {
+  alert("The form was reset");
+}
+</script> -->
+
+
+<!-- 10. onresize -->
+<!-- <p id="demo"></p>
+<h2>Ubah ukuran jendela browser</h2>
+<p id="ukuran">Ukuran jendela: </p>
+
+<script>
+    window.onresize = function() {
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+
+        document.getElementById("ukuran").innerText =
+            "Ukuran jendela: " + width + " x " + height;
+    };
+</script> -->
+
+
+<!-- 11.oneselect -->
+<!-- Pilih sebuah teks: <input type="text" value="Block Aja teksnya" onselect="pemilihan()">
+
+<script>
+function pemilihan() {
+  alert("Kamu memilih sebuah teks!");
+}
+</script> -->
+
+
+<!-- 12.onsubmit -->
+<!-- <p>Fungsi ini akan berjalan jika kamu mengirim teks menggunakan tombol submit</p>
+
+<form action="/action_page.php" onsubmit="myFunction()">
+  Enter name: <input type="text" name="fname">
+  <input type="submit" value="Submit">
+</form>
+
+<script>
+function myFunction() {
+  alert("Teks Telah Di Submit/Kirim");
+} -->
+</script>
+</body>
+</html>
